@@ -23,16 +23,17 @@ const Projects = () => {
       domain: 'Front-end',
       category: 'Personal Project'
     },
-    {
-      title: 'Youtube Homepage Clone',
-      description: 'A YouTube homepage clone featuring REST API integration',
-      image: '▶',
-      tech: ['React', 'Vite', 'Tailwind CSS', 'Express JS', 'RestAPI'],
-      demoLink: 'https://youtube-clone-frontend-mocha-iota.vercel.app/',
-      codeLink: 'https://github.com/Sam0042/youtube-clone',
-      domain: 'Full-stack',
-      category: 'Personal Project'
-    },
+    // {
+    // NOT FINISHED YET
+    //   title: 'Youtube Homepage Clone',
+    //   description: 'A YouTube homepage clone featuring REST API integration',
+    //   image: '▶',
+    //   tech: ['React', 'Vite', 'Tailwind CSS', 'Express JS', 'RestAPI'],
+    //   demoLink: 'https://youtube-clone-frontend-mocha-iota.vercel.app/',
+    //   codeLink: 'https://github.com/Sam0042/youtube-clone',
+    //   domain: 'Full-stack',
+    //   category: 'Personal Project'
+    // },
     {
       title: 'Portfolio Website',
       description: 'A personal portfolio website showcasing projects, skills, personal introduction, and contact information',
