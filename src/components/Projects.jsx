@@ -8,7 +8,7 @@ const Projects = () => {
       description: 'A Management Information System developed to facilitate the recording of mosque finances and activities',
       image: '🕌',
       tech: ['Laravel', 'MySQL', 'Bootstrap', 'Figma', 'UML', 'Black Box Testing', 'UAT'],
-      demoLink: '',
+      demoLink: 'https://masjidjannah.free.nf/',
       codeLink: 'https://github.com/Sam0042/sim-masjid-dummy.git',
       domain: 'Full-stack',
       category: 'Final Project'
